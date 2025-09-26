@@ -1,0 +1,43 @@
+# Node
+node_modules/
+dist/
+build/
+.turbo/
+.eslintcache
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Android
+*.iml
+.gradle
+local.properties
+/.idea/
+/.gradle/
+/captures/
+*.apk
+*.ap_*
+*.aab
+
+# iOS
+Pods/
+DerivedData/
+*.xcworkspace
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+

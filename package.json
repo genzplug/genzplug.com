@@ -1,0 +1,21 @@
+{
+  "name": "bigo-live-clone",
+  "private": true,
+  "version": "0.0.1",
+  "packageManager": "pnpm@8.15.4",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "^2.0.5"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  }
+}
+
